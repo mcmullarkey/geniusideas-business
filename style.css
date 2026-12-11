@@ -187,6 +187,7 @@ hr.rainbow {
 .footer { background: #000080; color: #fff; text-align: center; font-size: 13px; padding: 8px; }
 .footer a, .footer a:visited { color: #ffff00; }
 .webring { font-family: "Courier New", monospace; }
+.fine-print { font-size: 9px; color: #9999cc; margin: 4px 0 0; }
 
 /* phones existed in 1996? no. but be nice anyway */
 @media (max-width: 600px) {
