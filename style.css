@@ -1,7 +1,19 @@
 /* 1996. Made in Notepad. Readable on purpose. */
 
 /* No "cursive" fallback: on iPhone it becomes a script font.
-   Chalkboard SE is the Comic-ish font iOS/macOS actually ship. */
+   Comic Neue (bundled in fonts/, OFL license) covers phones without Comic Sans. */
+@font-face {
+  font-family: "Comic Neue";
+  src: url("fonts/comic-neue-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Comic Neue";
+  src: url("fonts/comic-neue-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
 :root {
   --comic: "Comic Sans MS", "Comic Neue", "Chalkboard SE", "Chalkboard", "Arial Rounded MT Bold", Arial, sans-serif;
 }
