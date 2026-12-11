@@ -1,5 +1,11 @@
 /* 1996. Made in Notepad. Readable on purpose. */
 
+/* No "cursive" fallback: on iPhone it becomes a script font.
+   Chalkboard SE is the Comic-ish font iOS/macOS actually ship. */
+:root {
+  --comic: "Comic Sans MS", "Comic Neue", "Chalkboard SE", "Chalkboard", "Arial Rounded MT Bold", Arial, sans-serif;
+}
+
 body {
   margin: 0;
   padding: 16px 8px;
@@ -108,7 +114,7 @@ marquee {
 }
 
 h2 {
-  font-family: "Comic Sans MS", "Comic Neue", cursive;
+  font-family: var(--comic);
   color: #cc0000;
   text-align: center;
   text-shadow: 2px 2px 0 #ffcc00;
@@ -148,7 +154,21 @@ hr.rainbow {
 .archive td { vertical-align: top; }
 .archive .date { font-family: "Courier New", monospace; font-size: 13px; white-space: nowrap; }
 
-.big-link { font-size: 26px; font-weight: bold; font-family: "Comic Sans MS", cursive; }
+.big-link {
+  display: inline-block;
+  max-width: 100%;
+  padding: 10px 16px;
+  background: #ff0000;
+  color: #ffff00 !important;
+  border: 4px outset #ff8080;
+  font-family: var(--comic);
+  font-size: clamp(18px, 5vw, 26px);
+  font-weight: bold;
+  text-decoration: none;
+  text-shadow: 2px 2px 0 #000;
+}
+.big-link:hover { background: #cc0000; }
+.big-link:active { border-style: inset; }
 
 .updated { margin-top: 24px; font-style: italic; font-size: 13px; text-align: right; }
 
